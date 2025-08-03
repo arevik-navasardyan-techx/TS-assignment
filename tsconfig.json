@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES6",          // Set the JavaScript version (ES6 is modern JavaScript)
+    "module": "commonjs",     // Use CommonJS module format (standard for Node.js)
+    "strict": true,           // Enable all strict type-checking options
+    "esModuleInterop": true,  // Allow default imports from non-ESM modules
+    "skipLibCheck": true,     // Skip type checking of declaration files (improves compilation speed)
+    "forceConsistentCasingInFileNames": true  // Ensure consistent casing in file names
+  },
+  "include": [
+    "*.ts"             // Include all TypeScript files in the 'src' folder (you can change this to match your setup)
+  ],
+  "exclude": [
+    "node_modules",           // Exclude 'node_modules' from compilation
+    "**/*.spec.ts"            // Exclude test files if you have any (optional)
+  ]
+}
